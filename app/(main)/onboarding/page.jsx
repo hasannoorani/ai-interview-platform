@@ -204,8 +204,8 @@ export default function OnboardingPage() {
 
                 {/* bio */}
                 <Textarea
-                  rows={4}
-                  maxLength={300}
+                  rows={6}
+                  maxLength={3000}
                   placeholder="Tell interviewees about your background, what you specialise in, and what they can expect from a session with you."
                   value={form.bio}
                   onChange={(e) =>
